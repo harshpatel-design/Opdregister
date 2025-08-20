@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OPD Register</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <div class="nav">
+        <div class="remove"> <button class="newCase">New Case</button> <button class="hide show">Show Opd</button></div>
+
+        <div class="searchbox">
+            <input type="text" placeholder="Patient Name / OPDNUMBER / UHID" id="searchInp">
+            <button id="searchBtn" onclick="search()">Search</button>
+        </div>
+    </div>
+
+    <div class="container-fluid hide">
+        <form action="#" class="form">
+            <div class="container">
+                <div class="row1 from-row">
+                    <span class="title">Basic Detail</span>
+                    <div class="col from-col">
+                        <div class="date-container">
+                            <label class="lable1">Date-Time<span class=" errorDate hide error red">InValid
+                                    Date</span></label>
+                            <input type="date" class="imp" id="dateInput" name="dateInput">
+                            <input type="time" class="imp" id="timeInput" name="timeInput">
+                            <label><span class=" errorTime error red hide ">InValid Time</span></label>
+                            <input type="text" placeholder=" OPD NUMBER" class="opdnumber" disabled>
+                            <input type="text" placeholder="UHID" class="uhid" disabled>
+                            <input type="checkbox" class="walkCheck">
+                            <label class="walk">WALK IN</label>
+                        </div>
+                    </div>
+
+                    <div class="col from-col">
+                        <div class="date-container">
+                            <label class="lable1">Doctor<span class=" errorDoctorName error red hide ">InValid Dr
+                                    Name</span></label>
+                            <input type="text" placeholder=" Doctore Name" class="imp doctorename" id="doctorename"
+                                name="doctorename">
+                            <input type="text" placeholder="Moblie" class="moblieInp">
+                            <label class="roomlable">Room</label>
+                            <select>
+                                <option value="1">1</option>
+                                <option value="2">2</option>
+                                <option value="3">3</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="col from-col">
+                        <div class="date-container">
+                            <label class="lable1">Attending Dr.</label>
+                            <input type="text" placeholder="Attending Dr." class="atterdoctore">
+                        </div>
+                    </div>
+                    <div class="col from-col">
+                        <div class="date-container">
+                            <label class="lable1">Ref Doc</label>
+                            <input type="text" placeholder="Ref Doc">
+                            <input type="text" placeholder="Mobile" class="moblieInp">
+                            <label class="reflable"> Ref. MRN</label>
+                            <input type="text" placeholder=" Ref. MRN">
+                        </div>
+                    </div>
+                    <div class="col from-col">
+                        <div class="date-container">
+                            <label class="lable1">Source Info</label>
+                            <input type="text" placeholder="Source Info">
+                            <input type="text" placeholder="Other" class="otherInp">
+                            <input type="text" placeholder="Mobile" class="moblieInp ">
+                        </div>
+                    </div>
+                    <div class="col from-col">
+                        <div class="date-container">
+                            <label class="lable1">Visit Type <span class=" errorCases hide error red  ">only
+                                    New/Old</span></label>
+                            <select id="case" class="imp select" name="select">
+                                <option value="">NEW / OLD</option>
+                                <OPtion value="NEW">NEW</OPtion>
+                                <OPtion value="OLD">OLD</OPtion>
+                            </select>
+
+                            <select id="Scheduled">
+                                <option value="1">Scheduled</option>
+                                <option value="2">Cancelled</option>
+                            </select>
+
+                            <label class="htlable">Ht.</label><input type="text" placeholder="CM" class="messuer">
+                            <label class="wtlable">Wt.</label><input type="text" placeholder="WT" class="messuer">
+                            <label class="bglable">BG.</label>
+                            <select>
+                                <option value=""></option>
+                                <option value="1">New Case</option>
+                                <option value="2">Old Case</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row2 from-row">
+                    <span class="title">Patient Detail</span>
+                    <div class="col from-col">
+                        <div class="date-container">
+                            <label class="lable1">Patient <span class=" errorName sttt hide error red">InValid
+                                    Name</span></label>
+                            <input type="text" placeholder="Patient Full Name" class="patientName imp" id="PatientName"
+                                name="PatientName">
+                            <input type="text" placeholder="Family/Group">
+                            <input type="text" placeholder="Moblie" class="moblieInp">
+                        </div>
+                    </div>
+
+                    <div class="col from-col">
+                        <div class="date-container">
+                            <label class="lable1">Gender<span class=" errorGender sttt hide error red">InValid
+                                    Gender</span></label>
+                            <select id="gender" class="imp select" name="gender">
+                                <option value="">Gender</option>
+                                <option value="Male">MALE</option>
+                                <option value="Male">FEMALE</option>
+                            </select>
+                            <input type="checkbox" class="walkCheck">
+                            <label class="" style="margin-left: 5px;">Birthdate Provided</label>
+                            <label class="" style="margin-left: 10px;">DOB</label>
+                            <input type="date" class="" name="dd" id="dd">
+                            <label><span class=" errorBdate hide error sttt red">InValid Age</span></label>
+                            <label style="margin-left: 5px;">Age <span class=" errorAge sttt hide error red">Valid
+                                    Number</span></label>
+                            <input type="text" placeholder="YY" class="messuer imp" id="PatientAge"
+                                style="text-align: center; width: 40px;">
+
+                            <label style="margin: 0px 5px;">Y</label>
+                            <input type="text" placeholder="MM" class="messuer"
+                                style="text-align: center; width: 40px;">
+                            <label style="margin: 0px 5px;">M</label>
+                            <input type="text" placeholder="DD" class="messuer"
+                                style="text-align: center; width: 4 0px;">
+                            <label style="margin: 0px 5px;">D</label>
+                        </div>
+                    </div>
+
+                    <div class="col from-col">
+                        <div class="date-container">
+                            <label class="lable1">Contact No.<span class=" errorNumber sttt hide error red">InValid
+                                    Number</span></label>
+                            <input type="text" placeholder="Moblie No." class="moblieInp imp" id="conectNumber"
+                                minlength="0" maxlength="10" name="conectNumber">
+                            <input type="text" placeholder="Lanldine No." class="moblieInp">
+                            <label>Email</label>
+                            <input type="text" placeholder="Email Id" class="atterdoctore">
+                            <select class="">
+                                <option value="select">NO DND</option>
+                                <option value="Male">FULL DND</option>
+                                <option value="Female">Promtional DND</option>
+                            </select>
+
+                        </div>
+                    </div>
+
+
+                    <div class="col from-col" style="margin-top: 5px;">
+                        <div class="date-container">
+                            <div class="table-row">
+                                <div class="table-col">
+                                    <span class="">Emg. Contact</span>
+                                    <input type="text" placeholder="Perent or Emergency Name" class="Binput">
+                                </div>
+                                <div class="table-col">
+                                    <span class="">Number</span>
+                                    <input type="text" placeholder="Emergency Contact Number" class="Binput">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col from-col">
+                        <div class="date-container">
+                            <div class="table-row">
+                                <div class="table-col">
+                                    <span class="">Bill To</span>
+                                    <input type="text" placeholder="Bill To Name" class="Binput">
+                                </div>
+                                <div class="table-col">
+                                    <span class="">Bill con.No</span>
+                                    <input type="text" placeholder=">Bill con.No" class="Binput">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col from-col">
+                        <div class="date-container">
+                            <div class="table-row">
+                                <div class="table-col">
+                                    <span class="">Address</span>
+                                    <input type="text" placeholder="Address Line1" class="Binput">
+                                </div>
+                                <div class="table-col">
+                                    <span class="">Native</span>
+                                    <input type="text" placeholder="Native place" class="Binput">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col from-col">
+                        <div class="date-container">
+                            <div class="table-row">
+                                <div class="table-col">
+                                    <span class="">Line2</span>
+                                    <input type="text" placeholder="Address Line2" class="Binput">
+                                </div>
+                                <div class="table-col">
+                                    <span class="">Taluka</span>
+                                    <input type="text" placeholder="Taluka" class="Binput">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col from-col">
+                        <div class="date-container">
+                            <div class="table-row">
+                                <div class="table-col">
+                                    <span class="">Area</span>
+                                    <input type="text" placeholder="Area/ Locality" class="Binput">
+                                </div>
+                                <div class="table-col">
+                                    <span class="">District</span>
+                                    <input type="text" placeholder="District" class="Binput">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col from-col">
+                        <div class="date-container">
+                            <div class="table-row cityrow">
+                                <div class="table-col citycol">
+                                    <!-- <span class="Town">Town/City</span> -->
+                                    <span class="Town">City/State</span>
+                                    <label><span class=" errorState sttt hide  red">Invalid State</span></label>
+
+                                    <select name="s" id="s" class="imp select">
+                                        <option value="">Select State</option>
+                                    </select>
+                                    <select name="c" id="c" class="imp select">
+                                        
+                                    </select>
+                                    <label><span class=" errorCity city sttt hide  red">Invalid City</span></label>
+                                    <select name="con" id="con" class="imp select" style="width: fit-content;">
+                                        <option value="">Select country</option>
+                                        <option value="India">India</option>
+                                        <option value="Aus">Aus</option>
+                                    </select>
+                                    <label><span class=" errorCon sttt hide  red">Invalid country</span></label>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="col from-col">
+                        <div class="date-container">
+                            <div class="table-row">
+                                <div class="table-col">
+                                    <span class="">HealthID</span>
+                                    <input type="text" placeholder="National HealthID No." class="Binput">
+
+                                </div>
+                                <div class="table-col">
+                                    <span class="">Marital</span>
+                                    <input type="text" placeholder="Marital" class="Binput">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col from-col">
+                        <div class="date-container">
+                            <div class="table-row">
+                                <div class="table-col">
+                                    <span class="">ABHA Add</span>
+                                    <input type="text" placeholder="" class="Binput">
+
+                                </div>
+                                <div class="table-col">
+                                    <span class="">Number</span>
+                                    <input type="text" placeholder="" class="Binput">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col from-col">
+                <div class="btn">
+                    <button class="addObj" id="addObj" type="submit">Submit</button>
+                </div>
+            </div>
+        </form>
+
+        <div class="container2">
+            <div class="row1 from-row">
+                <span class="title">Add New Doctor</span>
+                <div class="col from2-col">
+                    <input type="text" placeholder="Doctor Name" class="" style="width: 220px;">
+                    <input type="text" placeholder="Moblie" class="moblieInp">
+                    <select id="qwe">
+                        <option value="1"></option>
+                        <option value="2">1</option>
+                        <option value="3">2</option>
+                        <option value="3">3</option>
+                    </select>
+                    <input type="text" placeholder="Hospital Name/Clinic Name" style="width: 220px;">
+                    <input type="text" placeholder="Town/City" class="moblieInp">
+                    <input type="text" placeholder="Address" class="width">
+                    <div class="btn">
+                        <button>Add Doctor</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col from-row padding">
+                <span class="title">Time Slots</span>
+                <p>Time Slots Select Doctor and Date then time slots will be displayed.</p>
+            </div>
+            <div class="col from-row complated">
+                <span class="title">Patient Picture</span>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="table">
+        <table id="mytable">
+            <thead>
+                <tr>
+                    <th class="dateTh">Date</th>
+                    <th>Time</th>
+                    <th>Case</th>
+                    <th class="Width">Dr Name</th>
+                    <th>PatientName</th>
+                    <th>PatientAge</th>
+                    <th>gender</th>
+                    <th>OPDNUMBER</th>
+                    <th>UHID</th>
+                    <th>City</th>
+                    <th>State</th>
+                    <th>country</th>
+                    <th>ContectNumber</th>
+                    <th>Edit</th>
+                    <th>Cancle</th>
+
+                </tr>
+            </thead>
+
+            <tbody id="tbody"></tbody>
+        </table>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

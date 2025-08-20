@@ -1,0 +1,561 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  text-decoration: none;
+  list-style: none;
+}
+
+body {
+  width: 100vw;
+}
+
+:root {
+  --blue: #007c9e;
+  --text: #838383;
+  --border: #c4c4c4;
+}
+
+.error {
+  display: block;
+}
+
+.container-fluid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  padding: 20px 10px;
+  gap: 30px;
+  max-width: 100%;
+}
+
+
+.container {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 30px;
+  position: relative;
+  width: 100%;
+}
+
+.title {
+  position: absolute;
+  top: -16px;
+  left: 20px;
+  font-size: 12px;
+  color: var(--blue);
+  font-weight: 500;
+  z-index: 1;
+  background: var(--blue);
+  color: white;
+  border-radius: 25px;
+  padding: 2px 15px;
+}
+
+.from-row {
+  position: relative;
+  padding: 20px 10px;
+  padding-top: 25px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  padding-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+
+.date-container {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.date-container label {
+  color: black;
+  font-weight: 500;
+  font-size: 12px;
+}
+
+.date-container input,
+.container2 input {
+  outline: none;
+  border-radius: 5px;
+  border: 1px solid #83838369;
+  padding: 2px 5px;
+  font-size: 12px;
+  letter-spacing: 0.1px;
+  font-weight: 400;
+  color: black;
+  height: 23px;
+  margin-left: 5px;
+  transition: 0.3s;
+}
+
+input::placeholder {
+  color: rgba(0, 0, 0, 0.6);
+  font-weight: 400;
+}
+
+.date-container input:focus {
+  border: 1px solid var(--blue);
+}
+
+.opdnumber,
+.uhid {
+  font-weight: 600 !important;
+  font-size: 13px !important;
+}
+
+.walkCheck {
+  height: 15px;
+  width: 15px;
+  margin-left: 10px !important;
+  margin-right: 3px;
+}
+
+.walk {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0px;
+}
+
+.imp {
+  border: 1px solid rgba(255, 0, 0, 0.4) !important;
+}
+
+.doctorename,
+.patientName {
+  width: 250px;
+}
+
+.moblieInp {
+  width: 120px;
+  margin-right: 10px;
+}
+
+.lable1 {
+  margin-right: 5px;
+}
+
+.atterdoctore {
+  width: 210px;
+}
+
+.otherInp {
+  width: 250px;
+}
+
+.date-container select {
+  margin-left: 6px;
+  margin-right: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  outline: none;
+  border-radius: 5px;
+  padding: 0px 8px;
+  height: 22px;
+  letter-spacing: 0px;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--border);
+}
+
+.date-container select#case,
+.date-container select#gender,
+#s,
+#c,
+#con {
+  background-color: rgba(220, 20, 60, 0.26);
+  color: black;
+  font-weight: 500;
+  border: none !important;
+
+}
+
+select option {
+  background: white;
+  color: var(--text);
+}
+
+#c,
+#s {
+  width: fit-content !important;
+}
+
+#con {
+  width: 100px;
+  text-align: center;
+}
+
+.cityrow {
+  display: flex !important;
+  align-items: center;
+
+}
+
+.citycol {
+  display: flex !important;
+  align-items: center !important;
+}
+
+.roomlable,
+.reflable {
+  margin-left: -5px !important;
+}
+
+.wtlable,
+.bglable {
+  margin-left: 5px;
+}
+
+.messuer {
+  width: 40px;
+}
+
+.htlable {
+  margin-left: 10px;
+}
+
+
+.Binput {
+  width: 240px;
+  margin-left: 5px !important;
+}
+
+.table-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.table-col {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  position: relative;
+}
+
+.table-col span {
+  color: black;
+  font-weight: 500;
+  font-size: 12px;
+  display: inline-flex;
+  width: 65px;
+}
+
+
+#qwe {
+  width: 230px;
+  margin-left: 5px;
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  margin: 2px;
+}
+
+.width {
+  width: 100% !important;
+}
+
+.from2-col input {
+  height: 23px !important;
+  transition: 0.3s !important;
+  font-size: 12px;
+  padding: 5px 8px;
+  margin: 2px !important;
+}
+
+.from2-col input:focus {
+  border: 1px solid var(--blue) !important;
+}
+
+
+.padding {
+  margin-top: 20px;
+  padding: 5px 10px !important;
+}
+
+.padding p {
+  font-size: 11px;
+  font-weight: 550;
+  padding: 11px 0px 5px 5px;
+}
+
+.complated {
+  width: 200px;
+  margin-top: 23px;
+  padding: 15px 20px;
+}
+
+.table {
+  display: flex;
+  align-items: center;
+  padding: 10px 5px;
+  overflow-x: scroll;
+}
+
+::-webkit-scrollbar {
+  width: 0px;
+  background: transparent;
+}
+
+#mytable {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 0px auto;
+}
+
+th,
+td,
+tr {
+  border: 1px solid var(--border);
+  ;
+  padding: 3px 7px;
+  text-align: center;
+}
+
+td {
+  font-size: 12px;
+}
+
+th {
+  background: var(--blue);
+  color: white;
+  font-weight: 400;
+  font-size: 12px;
+  letter-spacing: 0.1px;
+  padding: 5px 7px !important;
+}
+
+.hide {
+  display: none !important;
+}
+
+.remove {
+  margin-left: 30px !important;
+  display: flex;
+  align-items: center;
+  justify-content: left;
+  gap: 5px;
+  height: 100%;
+}
+
+.opdbtn {
+  margin-left: 50px;
+  margin-top: -20px;
+}
+
+.red {
+  color: red !important;
+}
+
+td .Delete {
+  border: none;
+  color: white;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+  margin: 0px !important;
+  background: red;
+  padding: 3px 10px;
+}
+
+td .Delete:hover {
+  color: rgba(255, 0, 0, 0.534);
+}
+
+.Edit {
+  color: var(--blue) !important;
+  border: 1px solid var(--blue);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-bottom: 0px !important;
+  margin-top: 0px !important;
+  background: transparent;
+  padding: 2px 10px !important;
+  width: 50px !important;
+
+}
+
+.Edit:hover {
+  background: #007c9e88;
+  color: white !important;
+  border: none;
+  outline: none;
+
+}
+
+
+button {
+  padding: 5px 15px;
+  margin-top: 5px;
+  background: var(--blue);
+  border: 0px;
+  outline: none;
+  color: white;
+  border-radius: 30px;
+  transition: 0.3s;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+button:hover {
+  background: white;
+  color: var(--blue);
+  border: 1px solid var(--blue);
+  outline: none;
+}
+
+.searchbox {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.searchbox input {
+  padding: 6px 8px;
+  padding-left: 10px;
+  margin-top: 4px;
+  margin-right: 5px;
+  border-radius: 20px;
+  border: 1px solid #007c9e;
+  outline: none;
+  width: 28%;
+  font-size: 12px;
+  font-weight: 500;
+  height: 30px;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  width: 100%;
+  height: 50px;
+  margin-top: 10px;
+}
+
+.searchbox button {
+  padding: 7px 10px;
+  width: 80px !important;
+}
+
+
+.newCase,
+.show {
+  width: 130px !important;
+}
+
+.dateTh {
+  width: 100px !important;
+}
+
+
+
+.errorTime {
+  display: inline-block;
+  position: absolute;
+  bottom: 30px;
+  left: 221px;
+
+}
+
+.errorState {
+  position: absolute;
+  left: -7px;
+  bottom: -8px;
+  width: fit-content !important;
+}
+
+.errorCon {
+  width: fit-content !important;
+  width: 130px !important;
+}
+
+.errorCity {
+  left: 321px !important;
+  position: absolute;
+  top: -15px;
+  width: fit-content !important;
+}
+
+@media screen and (max-width: 768px) {
+
+  .container-fluid {
+    margin-top: 10px !important;
+    grid-template-columns: 1fr;
+
+  }
+
+  .nav {
+    display: grid;
+    grid-template-columns: 1fr 6fr;
+  }
+
+  .remove button {
+    width: 100px !important;
+  }
+
+  .searchbox {
+    display: flex;
+    align-items: center;
+    justify-content: right;
+    padding: 0PX 10px;
+  }
+
+  .searchbox input {
+    flex: 1 !important;
+  }
+
+  .errorTime {
+    display: inline-block;
+    position: absolute;
+    bottom: 6px;
+    left: 199px;
+}
+
+.errorState {
+  bottom: -14px;
+}
+
+.errorCity  {
+  left: 300px !important;
+}
+}
+
+
+@media screen and (max-width: 576px) {
+  .nav {
+    grid-template-columns: 1fr;
+    gap: 0px;
+  }
+
+  .table {
+    margin-top: 30px;
+  }
+
+  .remove {
+    margin-left: 10px !important;
+  }
+
+  th,
+  td,
+  tr {
+    padding: 2px 3px;
+  }
+
+
+}
